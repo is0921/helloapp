@@ -9,7 +9,7 @@ public class HelloApp {
         }
     }
 }
-.public class InnerHelloApp {
+public class InnerHelloApp {
 
     
 }
